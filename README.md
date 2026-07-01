@@ -27,6 +27,9 @@ Trained on an NVIDIA GTX 1660 Ti. Final **test accuracy: 91.9%** (12 epochs).
 ## Model
 Three convolutional blocks (32 → 64 → 128 channels), each: `Conv → BatchNorm → ReLU → Conv → BatchNorm → ReLU → MaxPool → Dropout`, then adaptive pooling and a fully-connected classifier. The same architecture also handles CIFAR-10 (set `in_channels=3`). See `model.py`.
 
+## Data & confidentiality
+This project uses **FashionMNIST**, a public dataset (MIT License) — free to use. It demonstrates the training methodology. The real proprietary datasets I worked with in production **cannot be shared** for confidentiality reasons.
+
 ## About
 Built by **Ahmed Mehouachi** — Software Engineer, Applied AI & Computer Vision.
 🔗 [linkedin.com/in/mehouachiahmed](https://www.linkedin.com/in/mehouachiahmed) · 💻 [github.com/mehouachiahmed](https://github.com/mehouachiahmed)
